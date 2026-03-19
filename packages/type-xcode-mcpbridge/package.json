@@ -1,0 +1,20 @@
+{
+  "name": "@xcode-mcp-manager/type-xcode-mcpbridge",
+  "version": "0.0.1",
+  "description": "Precise TypeScript types for every xcrun mcpbridge JSON-RPC 2.0 call",
+  "author": "Andrei Blinov",
+  "license": "MIT",
+  "homepage": "https://github.com/ndrblinov/xcode-mcp-manager",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "types":  "./dist/index.d.mts"
+    }
+  },
+  "scripts": {
+    "build":     "tsdown src/index.ts --format esm --dts --out-dir dist",
+    "dev":       "tsdown src/index.ts --format esm --dts --out-dir dist --watch",
+    "typecheck": "tsc --noEmit"
+  }
+}

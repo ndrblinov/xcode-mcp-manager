@@ -1,0 +1,63 @@
+_tasks
+
+# dependencies
+node_modules
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# pnpm
+.pnpm-store
+.pnpm-debug.log
+pnpm-debug.log*
+
+# turbo
+.turbo
+**/.turbo
+
+# build output
+dist
+build
+out
+# un-ignore the published app bundle so it can be committed and shipped via npm
+!/dist
+.next
+.nuxt
+.cache
+.output
+.vercel
+.svelte-kit
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# editor
+.DS_Store
+.vscode
+.idea
+*.swp
+*.swo
+Thumbs.db
+
+# testing
+coverage
+.nyc_output
+
+# typescript
+*.tsbuildinfo
+
+_direct

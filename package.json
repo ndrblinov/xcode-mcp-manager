@@ -1,0 +1,46 @@
+{
+  "name": "xcode-mcp-manager",
+  "version": "0.0.1",
+  "description": "MCP server that bridges Claude Code and Xcode - connects to any project opened at any time, auto-confirms permission dialogs, enables true agentic iOS/macOS development",
+  "author": "Andrei Blinov",
+  "license": "MIT",
+  "homepage": "https://github.com/ndrblinov/xcode-mcp-manager",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ndrblinov/xcode-mcp-manager.git"
+  },
+  "keywords": [
+    "mcp",
+    "xcode",
+    "claude",
+    "ios",
+    "macos",
+    "model-context-protocol",
+    "ai",
+    "agent"
+  ],
+  "type": "module",
+  "bin": {
+    "xcode-mcp-manager": "./dist/index.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev":            "turbo run dev --parallel",
+    "build":          "turbo run build",
+    "typecheck":      "turbo run typecheck",
+    "lint":           "knip",
+    "prepublishOnly": "pnpm build"
+  },
+  "devDependencies": {
+    "knip":       "^5.88.1",
+    "tsdown":     "^0.20.3",
+    "turbo":      "^2.8.19",
+    "typescript": "^5.8"
+  },
+  "packageManager": "pnpm@10.32.1"
+}

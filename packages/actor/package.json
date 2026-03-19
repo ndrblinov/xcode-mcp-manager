@@ -1,0 +1,26 @@
+{
+  "name": "@xcode-mcp-manager/actor",
+  "version": "0.0.1",
+  "description": "Background actor that polls for Xcode, spawns xcrun mcpbridge, and manages the JSON-RPC bridge lifecycle",
+  "author": "Andrei Blinov",
+  "license": "MIT",
+  "homepage": "https://github.com/ndrblinov/xcode-mcp-manager",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.mts"
+    }
+  },
+  "scripts": {
+    "build": "tsdown src/index.ts --format esm --dts --out-dir dist",
+    "dev": "tsdown src/index.ts --format esm --dts --out-dir dist --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@xcode-mcp-manager/bridge-updates": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0"
+  }
+}

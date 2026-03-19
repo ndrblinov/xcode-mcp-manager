@@ -1,0 +1,27 @@
+{
+  "name": "@xcode-mcp-manager/mcp-server",
+  "version": "0.0.1",
+  "description": "Re-exports of @modelcontextprotocol/sdk server surface used by xcode-mcp-manager",
+  "author": "Andrei Blinov",
+  "license": "MIT",
+  "homepage": "https://github.com/ndrblinov/xcode-mcp-manager",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "types":  "./dist/index.d.mts"
+    }
+  },
+  "scripts": {
+    "build":     "tsdown src/index.ts --format esm --dts --out-dir dist",
+    "dev":       "tsdown src/index.ts --format esm --dts --out-dir dist --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk":               "^1.0.0",
+    "@xcode-mcp-manager/type-xcode-mcpbridge": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0"
+  }
+}
